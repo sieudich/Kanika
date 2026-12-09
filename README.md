@@ -15,4 +15,4 @@ Kho phát hành **APK chính thức & cập nhật OTA** cho ứng dụng **Kani
 
 ## Yêu cầu
 - Android 11+ (API 30 trở lên), không cần Root (dùng Shizuku cho chế độ OTG FPS).
-- SHA-256 (Kanika-v2.0.0.apk): `ba8bfe5d4ff0cf388e640e9a776295a844002f97f6bad0a49c49e9fc8b28b172`
+- SHA-256 (Kanika-v2.0.0.apk): `7dd6ab2b2a06c12d741ebe7f70996bc4d2ac6646603dca1e77d573d9dc7bdd5f`
