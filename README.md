@@ -2,9 +2,6 @@
 
 Kho phát hành **APK chính thức & cập nhật OTA** cho ứng dụng **Kanika** (không chứa mã nguồn).
 
-## Tải ngay (1 chạm)
-- **Tải trực tiếp APK v2.0.0**: [https://github.com/sieudich/Kanika/releases/latest/download/Kanika-v2.0.0.apk](https://github.com/sieudich/Kanika/releases/latest/download/Kanika-v2.0.0.apk)
-- **Trang phát hành**: [GitHub Releases](https://github.com/sieudich/Kanika/releases/latest)
 
 ## Tính năng chính
 - **Chuột & Phím OTG 120Hz (Không Root)**: Khóa góc nhìn FPS 360° qua Shizuku, chống kéo nhầm joystick, tự nhả chuột khi khóa màn hình / kéo thanh thông báo.
