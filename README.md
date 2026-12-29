@@ -16,3 +16,4 @@ Kho phát hành **APK chính thức** cho ứng dụng **Kanika** (không chứa
 - Android 11+ (API 30 trở lên), không cần Root (dùng Shizuku cho chế độ OTG FPS).
 - Ram máy khuyến nghị phải 6ram trở lên.
 
+## Lưu ý: APP KHÔNG HỔ TRƠ CẬP NHẬT QUA APP MẤY BẠN CHỊU KHÓ CẬP NHẬT BẰNG LINK HOẶC TRÊN ĐÂY, XIN CẢM ƠN MỌI NGƯỜI
