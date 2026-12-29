@@ -1,4 +1,4 @@
-# Kanika — FIX Chuột & Phím OTG 1000Hz cho Android chơi all map roblox 
+# Kanika — FIX Chuột & Phím OTG 1000Hz cho Android chơi all map roblox không cần map phím chơi như PC
 
 Kho phát hành **APK chính thức** cho ứng dụng **Kanika** (không chứa mã nguồn).
 
